@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: "docs"
+
+website:
+  title: "Mirsab Zar"
+  navbar:
+    left:
+      - text: "Home"
+        file: index.qmd
+      - text: "Blog"
+        file: blog.qmd
+      - text: "Projects"
+        file: projects.qmd
+    right:
+      - text: "Contact"
+        file: contact.qmd
+      - icon: github
+        href: https://github.com/
+format:
+  html:
+    theme:
+      - minty
+      - custom.scss
+    highlight-style: dracula
+    css: styles.css
+
+editor: visual
+

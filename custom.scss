@@ -1,0 +1,16 @@
+/*-- scss:defaults --*/
+// Main page background & text
+$body-bg: #344628;      // Olive forest green
+$body-color: #ffffff;   // White body text
+$headings-color: #ffffff;
+$link-color: #e6eadf;   // Soft sage-tinted white for links
+
+// Top navbar background & text
+$navbar-bg: #593d24;    // Warm wood brown
+$navbar-fg: #ffffff;    // White navbar links/title
+$navbar-hl: #dfd3c3;    // Warm sand highlight when hovering over nav links
+
+/*-- scss:rules --*/
+.navbar-logo {
+  filter: brightness(0) invert(1);
+}

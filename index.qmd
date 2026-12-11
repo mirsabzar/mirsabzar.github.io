@@ -1,0 +1,19 @@
+---
+title: "Mirsab Zar"
+image: Mirsab_Cropped_Head.jpg
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/mirsab-zar
+    - icon: github
+      text: Github
+      href: https://github.com/42mzar
+---
+
+Welcome to my website! My name is Mirsab[^1], and 
+I will be using this site to share posts and showcase projects that I am working on.
+
+
+[^1]: "Mir" is pronounced like the "mir" in "mirror", and "sab" is pronounced like the "sub" in "subway".
