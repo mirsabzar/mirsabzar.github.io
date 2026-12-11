@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "I have not added any projects here yet."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mirsab Zar",
+    "section": "",
+    "text": "Welcome to my website! My name is Mirsab1, and I will be using this site to share posts and showcase projects that I am working on."
+  },
+  {
+    "objectID": "index.html#footnotes",
+    "href": "index.html#footnotes",
+    "title": "Mirsab Zar",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\n“Mir” is pronounced like the “mir” in “mirror”, and “sab” is pronounced like the “sub” in “subway”.↩︎"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Mirsab’s Musings",
+    "section": "",
+    "text": "A Game of Chance\n\n\n\nprobability\n\ncards\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\nMirsab Zar\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Loading…"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "A Game of Chance",
+    "section": "",
+    "text": "Sometimes we make plans and act upon them enthusiastically, only to encounter issues that we had initially failed to foresee."
+  },
+  {
+    "objectID": "posts/welcome/index.html#the-problem",
+    "href": "posts/welcome/index.html#the-problem",
+    "title": "A Game of Chance",
+    "section": "The Problem",
+    "text": "The Problem\nDuring this last semester, I was working on writing a quiz for my statistics students and thought, “Why don’t I write a fun problem that will pique their curiosity about probability?” It had to be something a little more complex than rolling a die and substantially more interesting than calculating the probability that a particular credit card holder will default. So, naturally, I chose to give them a problem about playing cards.\nDuring the quiz, one of my students came up to me and asked me what an Ace of Spades is. I paused for a second; I did not anticipate this question. I asked the rest of the class if anyone else was confused about the references to playing cards and several hands shot up. I had assumed that everyone had played cards at some point in their life, but my assumption had just been proven incorrect.\nI have since made sure that my students understand the different denominations, suits, and colors in a standard deck of 52 cards, and now I would like to be better prepared for the future. For one, I plan on providing my future students with a detailed explanation on the makeup of a deck of cards before giving them a quiz that requires this knowledge. For two, I have decided to use my first post on this website in order to provide a public resource for all of my future students, and anyone else who sees this post, to learn about the basics of playing cards. Now, I am by no means an expert on playing cards, but I will do my best to explain what I do know."
+  },
+  {
+    "objectID": "posts/welcome/index.html#lets-play-cards",
+    "href": "posts/welcome/index.html#lets-play-cards",
+    "title": "A Game of Chance",
+    "section": "Let’s Play Cards!",
+    "text": "Let’s Play Cards!\n\nWhat’s in a Deck?\nA standard deck of cards consists of 52 cards. Sometimes, you may have extra cards, such as Jokers and blank cards, but we can disregard those for our purposes.\nEach of the 52 cards has a particular denomination and suit. There are 13 different denominations and 4 different suits. Each suit is associated with a particular color: either black or red. Half of the deck is black, while the other half is red.\nThe denominations are: 2, 3, 4, 5, 6, 7, 8, 9, 10, Jack, Queen, King, and Ace. The suits are: ♦ Diamonds, ♣ Clubs, ♥ Hearts, and ♠ Spades.1\nSo, for example, there are four ‘Ace’ cards, colored accordingly: Ace of ♦ Diamonds, Ace of ♣ Clubs, Ace of ♥ Hearts, and Ace of ♠ Spades. Similarly, there are four ‘7’ cards, four ‘King’ cards, four ‘4’ cards, and so on.\n\n\nProbability\nNow that we know what’s in a deck of cards, let’s use this knowledge to calculate some basic probabilities.\nSuppose we randomly draw one card from the deck. Our sample space, \\(S\\), in this case is the set of all 52 cards. Let \\(B\\) represent the set of all black cards and let \\(R\\) represent the set of all red cards. Since half of the deck is black and the other half is red, the probability of randomly drawing a black card is the same as the probability of randomly drawing a red card:\n\\[P(B)=P(R)=\\frac{26}{52}=\\frac{1}{2}.\\]\nThe probability of drawing a card of any one suit is the same as drawing a card of any other suit, with\n\\[P(♦)=P(♣)=P(♥)=P(♠)=\\frac{13}{52}=\\frac{1}{4},\\]\nand the probability of drawing a card of a certain denomination is\n\\[P(2)=P(3)=...=P(\\text{King})=P(\\text{Ace})=\\frac{4}{52}=\\frac{1}{13}.\\]\nAnd, of course, the proability of drawing any single card out of a deck is \\(\\frac{1}{52}\\).\nWhat about the probability of drawing a black Ace or a red King? We have four Aces and four Kings. Each set of four has two black cards (clubs and spades) and two red cards (diamonds and hearts). So, we have that\n\\[P(B\\cap\\text{Ace})=P(R\\cap\\text{King})=\\frac{2}{52}=\\frac{1}{26}.\\]\nWhat is \\(P(B\\cap♥)\\), the probability of drawing a black heart?"
+  },
+  {
+    "objectID": "posts/welcome/index.html#whats-next",
+    "href": "posts/welcome/index.html#whats-next",
+    "title": "A Game of Chance",
+    "section": "What’s Next?",
+    "text": "What’s Next?\nIs that it? Are we done? Some of my previous students know the answer to this question already. The answer is always, “No, we are never done.” Any time we learn something, there is always something else to learn.\nHowever, this post is only intended as an introduction to playing cards and their probabilities for those unfamiliar with the subject. We will explore further possibilities and probabilities in the future."
+  },
+  {
+    "objectID": "posts/welcome/index.html#footnotes",
+    "href": "posts/welcome/index.html#footnotes",
+    "title": "A Game of Chance",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nNote that there is no ‘1’ denomination and the suits are colored according to their actual assigned colors.↩︎"
+  }
+]

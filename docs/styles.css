@@ -1,0 +1,25 @@
+/* css styles */
+/* Executable code block container -> Deep charcoal-olive */
+div.sourceCode {
+  background-color: #1e2818 !important;
+  border: 1px solid #4d633c !important;
+  border-radius: 6px;
+}
+
+/* Code output blocks (console results) -> Warm dark brown box with crisp white text */
+.cell-output pre,
+.cell-output code {
+  background-color: #2b1d11 !important;
+  color: #f4f1ea !important;
+  border-left: 4px solid #593d24 !important;
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+
+/* Inline code (e.g., `x <- 5` inside a sentence) */
+p code, li code {
+  background-color: #26341d !important;
+  color: #e6eadf !important;
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+}
