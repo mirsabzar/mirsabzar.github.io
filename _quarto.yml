@@ -16,7 +16,7 @@ website:
       - text: "Contact"
         file: contact.qmd
       - icon: github
-        href: https://github.com/
+        href: https://github.com/mirsabzar
 format:
   html:
     theme:
